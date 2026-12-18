@@ -1,0 +1,21 @@
+# Build artifacts
+*.idsig
+*.keystore
+
+# Local original backup APK (do not publish)
+releases/backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Temp
+*.tmp
+*.bak
+*.log
