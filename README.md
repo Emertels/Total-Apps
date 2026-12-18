@@ -52,9 +52,9 @@ Partindo da base do *Mix-Apps*, o **Total-Apps 1.0.0** foi reconstruído e aprim
 
 ## 🖼️ Capturas de Tela
 
-| Grade Principal | Seletor de Idiomas | Configurações |
-|:---:|:---:|:---:|
-| ![Grade Principal](docs/screenshots/screen_main.png) | ![Seletor de Idiomas](docs/screenshots/screen_languages.png) | ![Configurações](docs/screenshots/screen_settings.png) |
+| Grade Principal | Configurações |
+|:---:|:---:|
+| ![Grade Principal](docs/screenshots/screen_main.png) | ![Configurações](docs/screenshots/screen_settings.png) |
 
 ---
 

@@ -52,9 +52,9 @@ Built and refined from the *Mix-Apps* foundation in pure Java:
 
 ## 🖼️ Screenshots
 
-| Main Grid | Language Selector | Settings |
-|:---:|:---:|:---:|
-| ![Main Grid](docs/screenshots/screen_main.png) | ![Language Selector](docs/screenshots/screen_languages.png) | ![Settings](docs/screenshots/screen_settings.png) |
+| Main Grid | Settings |
+|:---:|:---:|
+| ![Main Grid](docs/screenshots/screen_main.png) | ![Settings](docs/screenshots/screen_settings.png) |
 
 ---
 
