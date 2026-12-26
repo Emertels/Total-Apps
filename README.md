@@ -210,8 +210,3 @@ Entusiasta de tecnologia, informática, eletrônica, jogos, manutenção avança
 
 </div>
 
----
-
-## 📄 Licença
-
-Este projeto está licenciado sob a **Licença MIT** — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
